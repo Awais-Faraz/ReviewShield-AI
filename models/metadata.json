@@ -1,0 +1,74 @@
+{
+  "best_model": "Linear SVM",
+  "trained": "2026-12-10",
+  "dataset": "fake_reviews.csv",
+  "dataset_report": {
+    "rows": 40432,
+    "missing": 0,
+    "unknown_labels": 0,
+    "duplicates": 22,
+    "usable": 40410,
+    "genuine": 20215,
+    "fake": 20195
+  },
+  "test_size": 8082,
+  "results": {
+    "Logistic Regression": {
+      "cv_f1": 0.9462329817793688,
+      "accuracy": 0.9519920811680277,
+      "precision": 0.9580928481806775,
+      "recall": 0.945283486011389,
+      "f1": 0.9516450648055832,
+      "roc_auc": 0.9900437099888748,
+      "confusion_matrix": [
+        [
+          3876,
+          167
+        ],
+        [
+          221,
+          3818
+        ]
+      ],
+      "report": "              precision    recall  f1-score   support\n\n     genuine       0.95      0.96      0.95      4043\n        fake       0.96      0.95      0.95      4039\n\n    accuracy                           0.95      8082\n   macro avg       0.95      0.95      0.95      8082\nweighted avg       0.95      0.95      0.95      8082\n"
+    },
+    "Random Forest": {
+      "cv_f1": 0.9012638060596069,
+      "accuracy": 0.9111606038109379,
+      "precision": 0.9276332732423384,
+      "recall": 0.8918049022035157,
+      "f1": 0.9093663216359505,
+      "roc_auc": 0.97225321725592,
+      "confusion_matrix": [
+        [
+          3762,
+          281
+        ],
+        [
+          437,
+          3602
+        ]
+      ],
+      "report": "              precision    recall  f1-score   support\n\n     genuine       0.90      0.93      0.91      4043\n        fake       0.93      0.89      0.91      4039\n\n    accuracy                           0.91      8082\n   macro avg       0.91      0.91      0.91      8082\nweighted avg       0.91      0.91      0.91      8082\n"
+    },
+    "Linear SVM": {
+      "cv_f1": 0.9498853016451054,
+      "accuracy": 0.9543429844097996,
+      "precision": 0.9576059850374065,
+      "recall": 0.9507303788066354,
+      "f1": 0.9541557957510249,
+      "roc_auc": 0.9912960311462375,
+      "confusion_matrix": [
+        [
+          3873,
+          170
+        ],
+        [
+          199,
+          3840
+        ]
+      ],
+      "report": "              precision    recall  f1-score   support\n\n     genuine       0.95      0.96      0.95      4043\n        fake       0.96      0.95      0.95      4039\n\n    accuracy                           0.95      8082\n   macro avg       0.95      0.95      0.95      8082\nweighted avg       0.95      0.95      0.95      8082\n"
+    }
+  }
+}
